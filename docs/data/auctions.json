@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-11-11T11:41:47",
-  "total_count": 13,
+  "last_updated": "2026-11-14T07:12:24",
+  "total_count": 14,
   "auctions": [
-    {
-      "title": "JJ Kane - Southern California",
-      "date": "2026-11-12",
-      "date_display": "Thursday, November 12, 2026",
-      "location": "Southern California",
-      "source": "JJ Kane",
-      "url": "https://www.jjkane.com/auctions/timed-auction/2026-11-12/1280",
-      "auction_type": "Online Timed Auction",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "Nov 13, 2026, PUBLIC AUCTION OF MUNICIPALITIES VEHICLES, MISCELLANEOUS AND EQUIPMENT",
-      "date": "2026-11-13",
-      "date_display": "Friday, November 13, 2026",
-      "location": "General Auction Company , 1740 W REDLANDS BLVD , REDLANDS , CALIFORNIA",
-      "source": "GAC",
-      "url": "https://gacbids.com/auctions/1881093/lots",
-      "auction_type": "Timed Online",
-      "item_count": 529,
-      "notes": ""
-    },
     {
       "title": "Sacramento Equipment Auction",
       "date": "2026-11-14",
@@ -43,7 +21,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026355",
       "auction_type": "Timed",
-      "item_count": 2659,
+      "item_count": 2628,
       "notes": ""
     },
     {
@@ -76,7 +54,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/las-vegas-nv-usa-2026263",
       "auction_type": "Timed",
-      "item_count": 2174,
+      "item_count": 2277,
       "notes": ""
     },
     {
@@ -120,7 +98,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-auction-usa-2026285",
       "auction_type": "Timed",
-      "item_count": 3639,
+      "item_count": 3742,
       "notes": ""
     },
     {
@@ -129,7 +107,7 @@
       "date_display": "Thursday, December 10, 2026",
       "location": "Southern California",
       "source": "JJ Kane",
-      "url": "https://www.jjkane.com/auctions",
+      "url": "https://www.jjkane.com/auctions/timed-auction/2026-12-10/1290",
       "auction_type": "Online Timed Auction",
       "item_count": null,
       "notes": ""
@@ -142,7 +120,40 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-dealer-dismantler-auction-usa-2026289",
       "auction_type": "Timed",
-      "item_count": 121,
+      "item_count": 119,
+      "notes": ""
+    },
+    {
+      "title": "SATURDAY, DECEMBER 12TH-Ring 1 Colton: Heavy Equipment, Aerial, Trucks, Trailers, Autos & More. Accepting bids now or bid live Auction day!",
+      "date": "2026-12-12",
+      "date_display": "Saturday, December 12, 2026",
+      "location": "Colton, CA",
+      "source": "The Auction Company",
+      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/347",
+      "auction_type": "Live",
+      "item_count": 21,
+      "notes": ""
+    },
+    {
+      "title": "Sacramento Equipment Auction",
+      "date": "2026-12-12",
+      "date_display": "Saturday, December 12, 2026",
+      "location": "Sacramento, California",
+      "source": "Bar None",
+      "url": "https://barnoneauction.com/sacramento-equipment-auction-december-2026/",
+      "auction_type": "Live",
+      "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "MONDAY, DECEMBER 14TH-Ring 2 MADERA: ONLINE ONLY--Heavy Equipment, Farm Equipment, Trucks, Trailers, Containers, Attachments, Buckets, Tools, Lawn & Garden, & Much Much More. Auction begins closing at 10AM. BID ONLINE NOW.",
+      "date": "2026-12-14",
+      "date_display": "Monday, December 14, 2026",
+      "location": "Madera, CA",
+      "source": "The Auction Company",
+      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/348",
+      "auction_type": "Online",
+      "item_count": 5,
       "notes": ""
     }
   ]
