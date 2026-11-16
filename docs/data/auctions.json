@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-14T07:12:24",
-  "total_count": 14,
+  "last_updated": "2026-11-15T20:50:55",
+  "total_count": 15,
   "auctions": [
     {
       "title": "Sacramento Equipment Auction",
@@ -21,7 +21,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026355",
       "auction_type": "Timed",
-      "item_count": 2628,
+      "item_count": 2584,
       "notes": ""
     },
     {
@@ -98,7 +98,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-auction-usa-2026285",
       "auction_type": "Timed",
-      "item_count": 3742,
+      "item_count": 3796,
       "notes": ""
     },
     {
@@ -154,6 +154,17 @@
       "url": "https://bid.theauctioncompany.net/auctions/catalog/id/348",
       "auction_type": "Online",
       "item_count": 5,
+      "notes": ""
+    },
+    {
+      "title": "TUESDAY, DECEMBER 15TH-Ring 3 Colton: ONLINE ONLY-- Containers, Many \"Does Not Run\" items, Attachments, Buckets, Small Contractor's Equipment & Much More. Auction begins closing at 10AM. BID ONLINE NOW",
+      "date": "2026-12-15",
+      "date_display": "Tuesday, December 15, 2026",
+      "location": "Colton, CA",
+      "source": "The Auction Company",
+      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/349",
+      "auction_type": "Online",
+      "item_count": 0,
       "notes": ""
     }
   ]
