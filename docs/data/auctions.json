@@ -1,40 +1,7 @@
 {
-  "last_updated": "2026-11-19T10:24:18",
-  "total_count": 15,
+  "last_updated": "2026-11-25T08:02:58",
+  "total_count": 13,
   "auctions": [
-    {
-      "title": "Timed Land Auction",
-      "date": "2026-11-17",
-      "date_display": "Tuesday, November 17, 2026",
-      "location": "Perris, CA",
-      "source": "Vantage",
-      "url": "https://vantageauctions.com/auctions/nov2026/",
-      "auction_type": "Online",
-      "item_count": null,
-      "notes": "Online via Proxibid"
-    },
-    {
-      "title": "Woodburn Equipment Auction",
-      "date": "2026-11-20",
-      "date_display": "Friday, November 20, 2026",
-      "location": "Woodburn, Oregon",
-      "source": "Bar None",
-      "url": "https://barnoneauction.com/woodburn-equipment-auction-november-2026/",
-      "auction_type": "Live",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "Las Vegas, NV, USA",
-      "date": "2026-11-24",
-      "date_display": "Nov 24, 2026",
-      "location": "Las Vegas, NV",
-      "source": "Ritchie Bros",
-      "url": "https://www.rbauction.com/heavy-equipment-auctions/las-vegas-nv-usa-2026263",
-      "auction_type": "Timed",
-      "item_count": 2280,
-      "notes": ""
-    },
     {
       "title": "JJ Kane - Southern California Surplus",
       "date": "2026-12-03",
@@ -76,7 +43,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-auction-usa-2026285",
       "auction_type": "Timed",
-      "item_count": 4452,
+      "item_count": 4763,
       "notes": ""
     },
     {
@@ -94,11 +61,22 @@
       "title": "California Regional Dealer Dismantler Auction, USA",
       "date": "2026-12-11",
       "date_display": "Dec 11, 2026",
-      "location": "Perris, CA",
+      "location": "Dunnigan, CA",
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-dealer-dismantler-auction-usa-2026289",
       "auction_type": "Timed",
-      "item_count": 124,
+      "item_count": 63,
+      "notes": ""
+    },
+    {
+      "title": "Dec 11, 2026, PUBLIC AUCTION OF MUNICIPALITIES VEHICLES, MISCELLANEOUS AND EQUIPMENT",
+      "date": "2026-12-11",
+      "date_display": "Friday, December 11, 2026",
+      "location": "Online - Redlands, CA",
+      "source": "GAC",
+      "url": "https://gacbids.com/auctions/1890531/lots",
+      "auction_type": "Timed Online",
+      "item_count": 120,
       "notes": ""
     },
     {
@@ -153,7 +131,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026275",
       "auction_type": "Timed",
-      "item_count": 1214,
+      "item_count": 1502,
       "notes": ""
     },
     {
