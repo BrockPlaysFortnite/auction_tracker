@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T09:39:13",
-  "total_count": 14,
+  "last_updated": "2026-12-01T20:24:46",
+  "total_count": 13,
   "auctions": [
     {
       "title": "JJ Kane - Southern California Surplus",
@@ -43,7 +43,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-auction-usa-2026285",
       "auction_type": "Timed",
-      "item_count": 4913,
+      "item_count": 4266,
       "notes": ""
     },
     {
@@ -58,17 +58,6 @@
       "notes": ""
     },
     {
-      "title": "JJ Kane - Southern California",
-      "date": "2026-12-10",
-      "date_display": "Thursday, December 10, 2026",
-      "location": "Southern California",
-      "source": "JJ Kane",
-      "url": "https://www.jjkane.com/auctions",
-      "auction_type": "Online Timed Auction",
-      "item_count": null,
-      "notes": ""
-    },
-    {
       "title": "California Regional Dealer Dismantler Auction, USA",
       "date": "2026-12-11",
       "date_display": "Dec 11, 2026",
@@ -76,7 +65,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-dealer-dismantler-auction-usa-2026289",
       "auction_type": "Timed",
-      "item_count": 67,
+      "item_count": 70,
       "notes": ""
     },
     {
@@ -87,7 +76,7 @@
       "source": "GAC",
       "url": "https://gacbids.com/auctions/1890531/lots",
       "auction_type": "Timed Online",
-      "item_count": 225,
+      "item_count": 268,
       "notes": ""
     },
     {
@@ -142,7 +131,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026275",
       "auction_type": "Timed",
-      "item_count": 1573,
+      "item_count": 1602,
       "notes": ""
     },
     {
