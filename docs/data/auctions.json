@@ -1,95 +1,7 @@
 {
-  "last_updated": "2026-12-01T20:24:46",
-  "total_count": 13,
+  "last_updated": "2026-12-13T08:04:09",
+  "total_count": 6,
   "auctions": [
-    {
-      "title": "JJ Kane - Southern California Surplus",
-      "date": "2026-12-03",
-      "date_display": "Thursday, December 03, 2026",
-      "location": "Southern California",
-      "source": "JJ Kane",
-      "url": "https://www.jjkane.com/auctions/timed-auction/2026-12-03/1288",
-      "auction_type": "Online Timed Auction",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "Fontana Equipment Auction",
-      "date": "2026-12-04",
-      "date_display": "Friday, December 04, 2026",
-      "location": "Fontana, California",
-      "source": "Bar None",
-      "url": "https://barnoneauction.com/fontana-equipment-auction-december-2026/",
-      "auction_type": "Live",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "WCA Public Auction",
-      "date": "2026-12-04",
-      "date_display": "Friday, December 04, 2026",
-      "location": "Lake Elsinore, CA",
-      "source": "WCA",
-      "url": "https://wca-online.com/auction-preview/",
-      "auction_type": "Live & Online",
-      "item_count": null,
-      "notes": "Preview: Wednesday December 2nd & Thursday December 3rd, 2026 - 8:00am to 4:30 pm"
-    },
-    {
-      "title": "California Regional Auction, USA",
-      "date": "2026-12-09",
-      "date_display": "Dec 9 - Dec 10, 2026",
-      "location": "Perris, CA",
-      "source": "Ritchie Bros",
-      "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-auction-usa-2026285",
-      "auction_type": "Timed",
-      "item_count": 4266,
-      "notes": ""
-    },
-    {
-      "title": "JJ Kane - Southern California",
-      "date": "2026-12-10",
-      "date_display": "Thursday, December 10, 2026",
-      "location": "Southern California",
-      "source": "JJ Kane",
-      "url": "https://www.jjkane.com/auctions/timed-auction/2026-12-10/1290",
-      "auction_type": "Online Timed Auction",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "California Regional Dealer Dismantler Auction, USA",
-      "date": "2026-12-11",
-      "date_display": "Dec 11, 2026",
-      "location": "Dunnigan, CA",
-      "source": "Ritchie Bros",
-      "url": "https://www.rbauction.com/heavy-equipment-auctions/california-regional-dealer-dismantler-auction-usa-2026289",
-      "auction_type": "Timed",
-      "item_count": 70,
-      "notes": ""
-    },
-    {
-      "title": "Dec 11, 2026, PUBLIC AUCTION OF MUNICIPALITIES VEHICLES, MISCELLANEOUS AND EQUIPMENT",
-      "date": "2026-12-11",
-      "date_display": "Friday, December 11, 2026",
-      "location": "Online - Redlands, CA",
-      "source": "GAC",
-      "url": "https://gacbids.com/auctions/1890531/lots",
-      "auction_type": "Timed Online",
-      "item_count": 268,
-      "notes": ""
-    },
-    {
-      "title": "SATURDAY, DECEMBER 12TH-Ring 1 Colton: Heavy Equipment, Aerial, Trucks, Trailers, Autos & More. Accepting bids now or bid live Auction day!",
-      "date": "2026-12-12",
-      "date_display": "Saturday, December 12, 2026",
-      "location": "Colton, CA",
-      "source": "The Auction Company",
-      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/347",
-      "auction_type": "Live",
-      "item_count": 21,
-      "notes": ""
-    },
     {
       "title": "Sacramento Equipment Auction",
       "date": "2026-12-12",
@@ -102,28 +14,6 @@
       "notes": ""
     },
     {
-      "title": "MONDAY, DECEMBER 14TH-Ring 2 MADERA: ONLINE ONLY--Heavy Equipment, Farm Equipment, Trucks, Trailers, Containers, Attachments, Buckets, Tools, Lawn & Garden, & Much Much More. Auction begins closing at 10AM. BID ONLINE NOW.",
-      "date": "2026-12-14",
-      "date_display": "Monday, December 14, 2026",
-      "location": "Madera, CA",
-      "source": "The Auction Company",
-      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/348",
-      "auction_type": "Online",
-      "item_count": 5,
-      "notes": ""
-    },
-    {
-      "title": "TUESDAY, DECEMBER 15TH-Ring 3 Colton: ONLINE ONLY-- Containers, Many \"Does Not Run\" items, Attachments, Buckets, Small Contractor's Equipment & Much More. Auction begins closing at 10AM. BID ONLINE NOW",
-      "date": "2026-12-15",
-      "date_display": "Tuesday, December 15, 2026",
-      "location": "Colton, CA",
-      "source": "The Auction Company",
-      "url": "https://bid.theauctioncompany.net/auctions/catalog/id/349",
-      "auction_type": "Online",
-      "item_count": 0,
-      "notes": ""
-    },
-    {
       "title": "Phoenix, AZ, USA",
       "date": "2026-12-17",
       "date_display": "Dec 17, 2026",
@@ -131,7 +21,7 @@
       "source": "Ritchie Bros",
       "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026275",
       "auction_type": "Timed",
-      "item_count": 1602,
+      "item_count": 1915,
       "notes": ""
     },
     {
@@ -141,6 +31,39 @@
       "location": "Woodburn, Oregon",
       "source": "Bar None",
       "url": "https://barnoneauction.com/woodburn-equipment-auction-december-2026/",
+      "auction_type": "Live",
+      "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "JJ Kane - Southern California Surplus",
+      "date": "2027-01-07",
+      "date_display": "Thursday, January 07, 2027",
+      "location": "Southern California",
+      "source": "JJ Kane",
+      "url": "https://www.jjkane.com/auctions/timed-auction/2027-01-07/1299",
+      "auction_type": "Online Timed Auction",
+      "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "Fontana Equipment Auction",
+      "date": "2027-01-08",
+      "date_display": "Friday, January 08, 2027",
+      "location": "Fontana, California",
+      "source": "Bar None",
+      "url": "https://barnoneauction.com/fontana-equipment-auction-january-2027/",
+      "auction_type": "Live",
+      "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "Sacramento Equipment Auction",
+      "date": "2027-01-09",
+      "date_display": "Saturday, January 09, 2027",
+      "location": "Sacramento, California",
+      "source": "Bar None",
+      "url": "https://barnoneauction.com/sacramento-equipment-auction-january-2027/",
       "auction_type": "Live",
       "item_count": null,
       "notes": ""
