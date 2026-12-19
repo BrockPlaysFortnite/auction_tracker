@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-13T08:04:09",
+  "last_updated": "2026-12-19T08:01:02",
   "total_count": 6,
   "auctions": [
-    {
-      "title": "Sacramento Equipment Auction",
-      "date": "2026-12-12",
-      "date_display": "Saturday, December 12, 2026",
-      "location": "Sacramento, California",
-      "source": "Bar None",
-      "url": "https://barnoneauction.com/sacramento-equipment-auction-december-2026/",
-      "auction_type": "Live",
-      "item_count": null,
-      "notes": ""
-    },
-    {
-      "title": "Phoenix, AZ, USA",
-      "date": "2026-12-17",
-      "date_display": "Dec 17, 2026",
-      "location": "Phoenix, AZ",
-      "source": "Ritchie Bros",
-      "url": "https://www.rbauction.com/heavy-equipment-auctions/phoenix-az-usa-2026275",
-      "auction_type": "Timed",
-      "item_count": 1915,
-      "notes": ""
-    },
     {
       "title": "Woodburn Equipment Auction",
       "date": "2026-12-18",
@@ -66,6 +44,28 @@
       "url": "https://barnoneauction.com/sacramento-equipment-auction-january-2027/",
       "auction_type": "Live",
       "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "JJ Kane - Southern California",
+      "date": "2027-01-14",
+      "date_display": "Thursday, January 14, 2027",
+      "location": "Southern California",
+      "source": "JJ Kane",
+      "url": "https://www.jjkane.com/auctions/timed-auction/2027-01-14/1301",
+      "auction_type": "Online Timed Auction",
+      "item_count": null,
+      "notes": ""
+    },
+    {
+      "title": "JAN 15, 2027, PUBLIC AUCTION OF MUNICIPALITIES VEHICLES, MISCELLANEOUS AND EQUIPMENT",
+      "date": "2027-01-15",
+      "date_display": "Friday, January 15, 2027",
+      "location": "General Auction Company , 1740 W REDLANDS BLVD , REDLANDS , CALIFORNIA",
+      "source": "GAC",
+      "url": "https://gacbids.com/auctions/1896438/lots",
+      "auction_type": "Timed Online",
+      "item_count": 77,
       "notes": ""
     }
   ]
