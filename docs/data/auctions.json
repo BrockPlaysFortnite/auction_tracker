@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T08:00:57",
-  "total_count": 5,
+  "last_updated": "2026-12-25T08:00:56",
+  "total_count": 6,
   "auctions": [
     {
       "title": "JJ Kane - Southern California Surplus",
@@ -54,7 +54,18 @@
       "source": "GAC",
       "url": "https://gacbids.com/auctions/1896438/lots",
       "auction_type": "Timed Online",
-      "item_count": 105,
+      "item_count": 169,
+      "notes": ""
+    },
+    {
+      "title": "Heavy Construction Equipment Auction",
+      "date": "2027-01-23",
+      "date_display": "Saturday, January 23, 2027",
+      "location": "Perris, CA",
+      "source": "Vantage",
+      "url": "https://vantageauctions.com/auctions/jan2027/",
+      "auction_type": "Live",
+      "item_count": null,
       "notes": ""
     }
   ]
