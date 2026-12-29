@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T08:00:55",
+  "last_updated": "2026-12-29T08:00:53",
   "total_count": 6,
   "auctions": [
     {
@@ -54,7 +54,7 @@
       "source": "GAC",
       "url": "https://gacbids.com/auctions/1896438/lots",
       "auction_type": "Timed Online",
-      "item_count": 169,
+      "item_count": 268,
       "notes": ""
     },
     {
