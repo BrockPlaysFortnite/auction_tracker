@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T08:00:53",
-  "total_count": 6,
+  "last_updated": "2026-12-31T08:00:56",
+  "total_count": 7,
   "auctions": [
     {
       "title": "JJ Kane - Southern California Surplus",
@@ -54,7 +54,7 @@
       "source": "GAC",
       "url": "https://gacbids.com/auctions/1896438/lots",
       "auction_type": "Timed Online",
-      "item_count": 268,
+      "item_count": 379,
       "notes": ""
     },
     {
@@ -67,6 +67,17 @@
       "auction_type": "Online",
       "item_count": null,
       "notes": "Online via Proxibid"
+    },
+    {
+      "title": "Woodburn Equipment Auction",
+      "date": "2027-01-29",
+      "date_display": "Friday, January 29, 2027",
+      "location": "Woodburn, Oregon",
+      "source": "Bar None",
+      "url": "https://barnoneauction.com/woodburn-equipment-auction-january-2027/",
+      "auction_type": "Live",
+      "item_count": null,
+      "notes": ""
     }
   ]
 }
